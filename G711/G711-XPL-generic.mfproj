@@ -32,7 +32,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -71,7 +71,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -96,7 +96,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -121,7 +121,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -146,7 +146,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -171,7 +171,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -196,7 +196,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -221,7 +221,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -246,7 +246,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -271,7 +271,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -296,7 +296,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -310,7 +310,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -335,7 +335,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -360,7 +360,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -385,7 +385,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -410,7 +410,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -435,7 +435,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -460,7 +460,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -485,7 +485,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -510,7 +510,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -535,7 +535,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -565,7 +565,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -607,7 +607,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -649,7 +649,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -691,7 +691,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -733,7 +733,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -775,7 +775,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -805,7 +805,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -847,7 +847,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -877,7 +877,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -907,7 +907,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -937,7 +937,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -967,7 +967,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -1009,7 +1009,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -1051,7 +1051,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -1093,7 +1093,7 @@
           "Type": "OutputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Modifiers": {
             "Items": [
@@ -1133,7 +1133,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -1161,7 +1161,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -1189,7 +1189,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -1203,7 +1203,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -1231,7 +1231,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -1259,7 +1259,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           }
         },
         {
@@ -1287,7 +1287,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Preconditions": [
             {
@@ -1325,7 +1325,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Preconditions": [
             {
@@ -1363,7 +1363,7 @@
           "Type": "InputConfigItem",
           "Controller": {
             "Name": "PW-G711",
-            "Serial": "SN-5303284738A76D9C"
+            "Serial": "SN-5303284748EC7E1C"
           },
           "Preconditions": [
             {

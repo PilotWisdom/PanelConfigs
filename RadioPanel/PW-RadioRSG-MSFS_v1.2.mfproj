@@ -74,8 +74,8 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "fe4800bb-241a-474f-81ea-8503157bc67e",
-              "Value": "",
+              "UUID": "0",
+              "Value": "(A:COM TRANSMIT:1, Bool)",
               "VarType": 2
             },
             "Type": "SimConnectSource"
@@ -106,8 +106,8 @@
         {
           "Source": {
             "SimConnectValue": {
-              "UUID": "-",
-              "Value": "",
+              "UUID": "0",
+              "Value": "(A:COM TRANSMIT:2, Bool)",
               "VarType": 2
             },
             "Type": "SimConnectSource"
@@ -441,6 +441,11 @@
         },
         {
           "button": {
+            "onPress": {
+              "Command": "(A:COM TRANSMIT:1, Bool) ! if{\n    0 (>K:PILOT_TRANSMITTER_SET)\n    0 (>K:COPILOT_TRANSMITTER_SET)\n}\n1 (>H:AS1000_MID_COM_Mic_1_Push)\n",
+              "PresetId": "-",
+              "Type": "MSFS2020CustomInputAction"
+            },
             "LongReleaseDelay": 350,
             "HoldDelay": 350,
             "RepeatDelay": 0
@@ -460,6 +465,11 @@
         },
         {
           "button": {
+            "onPress": {
+              "Command": "(A:COM TRANSMIT:2, Bool) ! if{\n    1 (>K:PILOT_TRANSMITTER_SET)\n    1 (>K:COPILOT_TRANSMITTER_SET)\n}\n1 (>H:AS1000_MID_COM_Mic_2_Push)\n",
+              "PresetId": "-",
+              "Type": "MSFS2020CustomInputAction"
+            },
             "LongReleaseDelay": 350,
             "HoldDelay": 350,
             "RepeatDelay": 0
