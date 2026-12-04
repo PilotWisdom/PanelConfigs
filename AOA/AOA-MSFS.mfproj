@@ -378,7 +378,7 @@
               "Active": true,
               "Ref": "8dfe3d93-4481-4811-b4f4-013a8095ab75",
               "Placeholder": "#",
-              "TestValue": "1"
+              "TestValue": "-333"
             }
           ]
         },
@@ -416,13 +416,13 @@
               "Active": true,
               "Ref": "8dfe3d93-4481-4811-b4f4-013a8095ab75",
               "Placeholder": "#",
-              "TestValue": "1"
+              "TestValue": "-18"
             },
             {
               "Active": true,
               "Ref": "d85305aa-3e10-48ff-ab8b-001b19585e84",
               "Placeholder": "!",
-              "TestValue": "1"
+              "TestValue": "-16"
             }
           ]
         }
